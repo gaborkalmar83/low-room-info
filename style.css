@@ -1,0 +1,40 @@
+@font-face{font-family:Barlow;src:url(img/barlow_regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(img/barlow_semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url(img/shoulders_extra.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--leather:#161312;--glow:#ffb469;--bone:#eadfc9;--dim:#b9ab92;--brass:#b98b45}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--leather) url(img/tolex.jpg) center top/520px;color:var(--bone);font:400 18px/1.6 Barlow,system-ui,sans-serif}
+a{color:var(--glow);text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--glow);outline-offset:4px}
+h1,h2,h3{font-family:"Big Shoulders",Impact,sans-serif;font-weight:800;line-height:1.02;margin:0;text-wrap:balance}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.plate{display:inline-block;padding:7px 20px 9px;background:url(img/brass.jpg) center/420px;color:#1d140b;font:800 24px/1 "Big Shoulders",sans-serif;border-radius:3px;box-shadow:0 2px 0 #0009,inset 0 0 0 1px #fff3;text-decoration:none}
+header{padding:24px 0}
+.stage{background:linear-gradient(90deg,#0d0b0af2 0,#0d0b0ab3 45%,#0d0b0a33 100%),url(img/stage.jpg) center/cover;border-block:1px solid #000;box-shadow:0 1px 0 #ffffff14}
+.stage .wrap{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:center;padding-block:64px}
+h1{font-size:clamp(46px,7.4vw,92px);color:var(--glow);text-shadow:0 0 34px #ff8a2a66}
+h1+p{font-size:21px;max-width:33em;margin:22px 0 0}
+.shot{border-radius:26px;border:7px solid #0b0908;box-shadow:0 0 0 1px #6b5636,0 28px 60px #000c}
+section{padding:80px 0}
+.duo{display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:center}
+.duo.turn{grid-template-columns:1fr 300px}
+.duo.turn .shot{order:2}
+h2{font-size:clamp(34px,4.6vw,56px)}
+h2+p{margin-top:16px;max-width:34em}
+.brass{background:url(img/brass.jpg) center/cover;color:#1d140b;box-shadow:0 6px 24px #000a,inset 0 1px 0 #fff5}
+.brass h2{color:#1d140b}
+.brass section{padding:60px 0}
+.brass a{color:#1d140b}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 44px;margin:30px 0 0}
+dt{font:800 26px/1.1 "Big Shoulders",sans-serif}
+dd{margin:6px 0 0;font-weight:600}
+footer{padding:36px 0 60px;color:var(--dim);border-top:1px solid #000;font-size:16px}
+footer a{margin-right:22px}
+.text{width:min(720px,100% - 40px);margin-inline:auto;padding:30px 0 70px}
+.text h1{font-size:clamp(40px,7vw,64px)}
+.text h1+p{font-size:18px;color:var(--dim)}
+.text h2{font-size:30px;margin-top:42px}
+.text h2+p{margin-top:8px}
+@media(max-width:800px){.stage .wrap,.duo,.duo.turn{grid-template-columns:1fr;gap:36px}.stage .wrap{padding-block:44px}.stage{background:linear-gradient(#0d0b0acc,#0d0b0aee),url(img/stage.jpg) center/cover}.shot{width:min(280px,78%);margin-inline:auto}.duo.turn .shot{order:0}section{padding:52px 0}dl{grid-template-columns:1fr}}
